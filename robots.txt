@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://mozflixoficial.github.io/Mozflix/sitemap.xml
